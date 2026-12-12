@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no">
+  <meta name="theme-color" content="#0b5394">
+  <title>Krankenhausdeutsch · الألمانية في المستشفى</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="topbar">
+    <button id="backBtn" class="back" hidden aria-label="رجوع">‹</button>
+    <div><div class="brand">🏥 Krankenhausdeutsch</div><small>الألمانية في المستشفى</small></div>
+  </header>
+  <main>
+    <section id="home" class="screen active">
+      <div class="hero"><span class="hero-icon">🩺</span><h1>تعلم الألمانية في المستشفى</h1><p>مصطلحات طبية وجمل أساسية مع الترجمة العربية والصور.</p></div>
+      <div class="home-actions">
+        <button class="main-action" data-go="learn"><span>📚</span><b>التعلّم</b><small>Lernen</small></button>
+        <button class="main-action" data-go="quiz"><span>📝</span><b>اختبر معلوماتك</b><small>Wissen testen</small></button>
+      </div>
+      <p class="note">اختر قسمًا للتعلّم أو ابدأ اختبارًا قصيرًا.</p>
+    </section>
+    <section id="learn" class="screen">
+      <div class="section-head"><h2>أقسام التعلّم</h2><p>اختر الفئة التي تريد مراجعتها</p></div>
+      <div id="catGrid" class="cat-grid"></div>
+    </section>
+    <section id="cards" class="screen">
+      <div class="section-head"><h2 id="cardsTitle">المفردات</h2><p>اضغط على البطاقة لرؤية التفاصيل وسماع النطق.</p></div>
+      <div id="cardGrid" class="card-grid"></div>
+    </section>
+    <section id="quizSetup" class="screen">
+      <div class="section-head"><h2>إعداد الاختبار</h2><p>اختبر مفرداتك الطبية بالألمانية.</p></div>
+      <label class="field-label" for="quizCat">اختر الفئة</label>
+      <select id="quizCat" class="select"></select>
+      <div class="field-label">عدد الأسئلة</div>
+      <div id="quizCount" class="count-options">
+        <button data-n="10" class="on">10</button><button data-n="20">20</button><button data-n="0">الكل</button>
+      </div>
+      <button id="startQuiz" class="primary">ابدأ الاختبار</button>
+    </section>
+    <section id="quizRun" class="screen">
+      <div class="quiz-top"><span id="counter">1 / 10</span><div class="progress"><div id="bar"></div></div></div>
+      <div id="qVisual" class="question-visual"></div>
+      <h2 id="qText" class="question-text"></h2>
+      <div id="options" class="options"></div>
+      <p id="feedback" class="feedback"></p>
+      <button id="nextQ" class="primary" hidden>التالي ›</button>
+    </section>
+    <section id="quizResult" class="screen">
+      <div class="result-card"><div class="result-icon">🏆</div><h2>نتيجة الاختبار</h2><div id="score" class="score">0 / 0</div><p id="resultMsg"></p></div>
+      <h3>الإجابات التي تحتاج إلى مراجعة</h3><ul id="wrongList" class="wrong-list"></ul>
+      <button id="retry" class="primary">اختبار جديد</button>
+    </section>
+  </main>
+  <div id="modal" class="modal" hidden>
+    <div class="modal-panel">
+      <button id="closeModal" class="close" aria-label="إغلاق">×</button>
+      <div id="modalVisual" class="modal-visual"></div>
+      <h2 id="modalDe" class="modal-de"></h2><p id="modalAr" class="modal-ar"></p>
+      <button id="speakBtn" class="primary speak">🔊 استمع إلى النطق الألماني</button>
+    </div>
+  </div>
+  <div id="exitBox" class="modal" hidden>
+    <div class="modal-panel confirm"><h3>الخروج من الاختبار؟</h3><p>هل تريد إنهاء الاختبار والعودة إلى الصفحة الرئيسية؟</p><div class="confirm-actions"><button id="exitNo" class="secondary">متابعة</button><button id="exitYes" class="primary">خروج</button></div></div>
+  </div>
+  <script src="js/data.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
