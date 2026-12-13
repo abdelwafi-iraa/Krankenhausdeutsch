@@ -270,7 +270,12 @@ const KH_UPLOADED_IMAGE_MAP = {
   l5:"../IMG_4290 5.jpg",
   l6:"../IMG_4290 6.jpg",
   l7:"../IMG_4290 7.jpg",
-  d8:"../IMG_4287.jpeg",
+  d5:"../IMG_4287.jpg",
+  d6:"../IMG_4287 2.jpg",
+  d7:"../IMG_4287 2.jpg",
+  d8:"../IMG_4287 3.jpg",
+  d9:"../IMG_4287 4.jpg",
+  d10:"../IMG_4287 5.jpg",
   d11:"../IMG_4314.jpeg"
 };
 window.KH_ITEMS.forEach(item => {
