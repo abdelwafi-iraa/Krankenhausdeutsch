@@ -32,7 +32,11 @@
   }
   function openCategory(catId) { const c = catOf(catId); $("cardsTitle").textContent = c.ar + " · " + c.de; const grid = $("cardGrid"); grid.innerHTML = ""; ITEMS.filter((i) => i.cat === catId).forEach((item) => { const card = el("div", "item-card"); card.appendChild(visual(item, false)); card.appendChild(el("div", "de", item.de)); card.appendChild(el("div", "ar", item.ar)); card.addEventListener("click", () => openModal(item)); grid.appendChild(card); }); show("cards"); }
   let modalItem = null;
-  function openModal(item) { modalItem = item; const old = $("modalVisual"); const fresh = visual(item, true); fresh.id = "modalVisual"; old.replaceWith(fresh); $("modalDe").textContent = item.de; $("modalAr").textContent = item.ar; $("modal").hidden = false; }
+  function openModal(item) { modalItem = item; const old = $("modalVisual"); const fresh = visual(item, true); fresh.id = "modalVisual"; old.replaceWith(fresh); $("modalDe").textContent = item.de; $("modalAr").textContent = item.ar;
+    const sourceBox = $("modalSource"); sourceBox.innerHTML = "";
+    const credit = (window.KH_IMAGE_CREDITS || []).find(c => item.img && item.img.includes(encodeURIComponent(c.file)));
+    if (credit) { const link = el("a", "", "مصدر الصورة والترخيص"); link.href = credit.source; link.target = "_blank"; link.rel = "noopener"; sourceBox.appendChild(link); sourceBox.appendChild(el("span", "", " · " + credit.license)); }
+    $("modal").hidden = false; }
   $("closeModal").addEventListener("click", () => ($("modal").hidden = true));
   $("modal").addEventListener("click", (e) => { if (e.target.id === "modal") $("modal").hidden = true; });
   $("speakBtn").addEventListener("click", () => speak(modalItem && modalItem.de));
