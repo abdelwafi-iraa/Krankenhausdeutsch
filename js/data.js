@@ -179,7 +179,7 @@ I("t12","respiratory","der linke Lungenunterlappen","الفص السفلي ال�
 I("t13","respiratory","das Herz","القلب","❤️",41),
 I("t14","respiratory","die Hauptschlagader (Aorta)","الشريان الأبهر","❤️",41),
 I("t15","respiratory","die Lungenarterie","الشريان الرئوي","❤️",41),
-I("t16","respiratory","das Herzbeutel (Perikard)","غشاء التامور / كيس القلب","❤️",41),
+I("t16","respiratory","der Herzbeutel (Perikard)","غشاء التامور / كيس القلب","❤️",41),
 I("t17","respiratory","das Zwerchfell","الحجاب الحاجز","🫁",41),
 I("g1","digestive","die Speiseröhre","المريء","🫃",43),
 I("g2","digestive","die Leber","الكبد","🫃",43),
