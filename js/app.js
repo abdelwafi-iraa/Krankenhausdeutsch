@@ -13,8 +13,23 @@
   $("backBtn").addEventListener("click", goBack);
   $("exitYes").addEventListener("click", () => { $("exitBox").hidden = true; quiz = null; history = []; show("home", false); });
   $("exitNo").addEventListener("click", () => ($("exitBox").hidden = true));
-  document.querySelectorAll("[data-go]").forEach((b) => b.addEventListener("click", () => { const target = b.dataset.go; if (target === "learn") renderCategories(); if (target === "quiz") prepareQuizSetup(); show(target === "quiz" ? "quizSetup" : target); }));
+  document.querySelectorAll("[data-go]").forEach((b) => b.addEventListener("click", () => { const target = b.dataset.go; if (target === "learn") renderCategories(); if (target === "quiz") prepareQuizSetup(); if (target === "worksheets") renderWorksheets(); show(target === "quiz" ? "quizSetup" : target); }));
   function renderCategories() { const grid = $("catGrid"); grid.innerHTML = ""; CATS.forEach((c) => { const count = ITEMS.filter((i) => i.cat === c.id).length; const btn = el("button", "cat-btn"); btn.appendChild(el("span", "c-icon", c.icon)); btn.appendChild(el("span", "c-de", c.de)); btn.appendChild(el("span", "c-ar", c.ar)); btn.appendChild(el("span", "c-count", count + " كلمة")); btn.addEventListener("click", () => openCategory(c.id)); grid.appendChild(btn); }); }
+  function renderWorksheets() {
+    const list = $("worksheetList"); list.innerHTML = "";
+    (window.KH_WORKSHEETS || []).forEach((w) => {
+      const card = el("article", "worksheet-card");
+      const head = el("div", "worksheet-head");
+      head.appendChild(el("strong", "worksheet-title", w.title));
+      head.appendChild(el("span", "worksheet-de", w.de));
+      card.appendChild(head);
+      card.appendChild(el("p", "worksheet-task", w.task));
+      const meta = el("div", "worksheet-meta", "المدة: " + w.duration + " · صفحة الدليل: " + w.page);
+      card.appendChild(meta);
+      if (w.link) { const a = el("a", "worksheet-link", "افتح التمرين الخارجي ↗"); a.href = w.link; a.target = "_blank"; a.rel = "noopener"; card.appendChild(a); }
+      list.appendChild(card);
+    });
+  }
   function openCategory(catId) { const c = catOf(catId); $("cardsTitle").textContent = c.ar + " · " + c.de; const grid = $("cardGrid"); grid.innerHTML = ""; ITEMS.filter((i) => i.cat === catId).forEach((item) => { const card = el("div", "item-card"); card.appendChild(visual(item, false)); card.appendChild(el("div", "de", item.de)); card.appendChild(el("div", "ar", item.ar)); card.addEventListener("click", () => openModal(item)); grid.appendChild(card); }); show("cards"); }
   let modalItem = null;
   function openModal(item) { modalItem = item; const old = $("modalVisual"); const fresh = visual(item, true); fresh.id = "modalVisual"; old.replaceWith(fresh); $("modalDe").textContent = item.de; $("modalAr").textContent = item.ar; $("modal").hidden = false; }
