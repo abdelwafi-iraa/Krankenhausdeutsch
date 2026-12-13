@@ -301,7 +301,12 @@ const KH_UPLOADED_IMAGE_MAP = {
   "t3": "https://raw.githubusercontent.com/abdelwafi-iraa/Krankenhausdeutsch/main/IMG_4388.jpg?v=respiratory-uploaded-six-20261213",
   "t4": "https://raw.githubusercontent.com/abdelwafi-iraa/Krankenhausdeutsch/main/IMG_4390.jpg?v=respiratory-uploaded-six-20261213",
   "t5": "https://raw.githubusercontent.com/abdelwafi-iraa/Krankenhausdeutsch/main/IMG_4393.jpg?v=respiratory-uploaded-six-20261213",
-  "t6": "https://raw.githubusercontent.com/abdelwafi-iraa/Krankenhausdeutsch/main/IMG_4392.jpg?v=respiratory-uploaded-six-20261213"
+  "t6": "https://raw.githubusercontent.com/abdelwafi-iraa/Krankenhausdeutsch/main/IMG_4392.jpg?v=respiratory-uploaded-six-20261213",
+  "t14": "https://raw.githubusercontent.com/abdelwafi-iraa/Krankenhausdeutsch/main/IMG_4395.jpg?v=heart-five-20261213",
+  "t15": "https://raw.githubusercontent.com/abdelwafi-iraa/Krankenhausdeutsch/main/IMG_4398.jpg?v=heart-five-20261213",
+  "t16": "https://raw.githubusercontent.com/abdelwafi-iraa/Krankenhausdeutsch/main/IMG_4403.jpg?v=heart-five-20261213",
+  "t17": "https://raw.githubusercontent.com/abdelwafi-iraa/Krankenhausdeutsch/main/IMG_4406.jpg?v=heart-five-20261213",
+  "t13": "https://raw.githubusercontent.com/abdelwafi-iraa/Krankenhausdeutsch/main/IMG_4407.jpg?v=heart-five-20261213"
   };
 window.KH_ITEMS.forEach(item => {
   if (KH_UPLOADED_IMAGE_MAP[item.id]) {
