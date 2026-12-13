@@ -296,11 +296,12 @@ const KH_UPLOADED_IMAGE_MAP = {
   "d9": "https://raw.githubusercontent.com/abdelwafi-iraa/Krankenhausdeutsch/main/IMG_4369.jpg?v=khfix-20261213-b6b536e",
   "d10": "https://raw.githubusercontent.com/abdelwafi-iraa/Krankenhausdeutsch/main/IMG_4370.jpg?v=khfix-20261213-b6b536e",
   "e4": "https://raw.githubusercontent.com/abdelwafi-iraa/Krankenhausdeutsch/main/IMG_4371.jpg?v=khfix-20261213-b6b536e",
-  
-  
-  
-  
-  
+  "t1": "https://raw.githubusercontent.com/abdelwafi-iraa/Krankenhausdeutsch/main/IMG_4387.jpg?v=respiratory-uploaded-six-20261213",
+  "t2": "https://raw.githubusercontent.com/abdelwafi-iraa/Krankenhausdeutsch/main/IMG_4394.jpg?v=respiratory-uploaded-six-20261213",
+  "t3": "https://raw.githubusercontent.com/abdelwafi-iraa/Krankenhausdeutsch/main/IMG_4388.jpg?v=respiratory-uploaded-six-20261213",
+  "t4": "https://raw.githubusercontent.com/abdelwafi-iraa/Krankenhausdeutsch/main/IMG_4390.jpg?v=respiratory-uploaded-six-20261213",
+  "t5": "https://raw.githubusercontent.com/abdelwafi-iraa/Krankenhausdeutsch/main/IMG_4393.jpg?v=respiratory-uploaded-six-20261213",
+  "t6": "https://raw.githubusercontent.com/abdelwafi-iraa/Krankenhausdeutsch/main/IMG_4392.jpg?v=respiratory-uploaded-six-20261213"
   };
 window.KH_ITEMS.forEach(item => {
   if (KH_UPLOADED_IMAGE_MAP[item.id]) {
@@ -309,10 +310,4 @@ window.KH_ITEMS.forEach(item => {
   }
 });
 
-// هذا القسم يعرض المصطلحات دون صور.
-window.KH_ITEMS.forEach(item => {
-  if (item.cat === "respiratory") {
-    delete item.img;
-    delete item.localImage;
-  }
-});
+// صور الجهاز التنفسي المعتمدة هي الصور الست المرفوعة من المستخدم فقط.
