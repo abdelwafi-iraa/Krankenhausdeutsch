@@ -263,15 +263,15 @@ window.KH_ITEMS.forEach(item => { const file = {"r1":"Hospital bed for patients.
 
 // الصور التي رفعها المستخدم: ربط صفحات الصور بالفئات والمفردات المطابقة.
 const KH_UPLOADED_IMAGE_MAP = {
-  d5:"IMG_4287.jpeg", d6:"IMG_4287.jpeg", d7:"IMG_4287.jpeg", d8:"IMG_4287.jpeg", d9:"IMG_4287.jpeg", d10:"IMG_4287.jpeg", d11:"IMG_4287.jpeg",
-  e1:"IMG_4288.jpeg", e2:"IMG_4288.jpeg", e3:"IMG_4288.jpeg",
-  w5:"IMG_4289.jpeg", w6:"IMG_4289.jpeg", w7:"IMG_4289.jpeg", w8:"IMG_4289.jpeg", w9:"IMG_4289.jpeg",
-  l1:"IMG_4290.jpeg", l2:"IMG_4290.jpeg", l3:"IMG_4290.jpeg", l4:"IMG_4290.jpeg", l5:"IMG_4290.jpeg", l6:"IMG_4290.jpeg", l7:"IMG_4290.jpeg",
-  t1:"IMG_4291.jpeg", t2:"IMG_4291.jpeg", t3:"IMG_4291.jpeg", t4:"IMG_4291.jpeg", t5:"IMG_4291.jpeg", t6:"IMG_4291.jpeg", t7:"IMG_4291.jpeg", t8:"IMG_4291.jpeg", t9:"IMG_4291.jpeg", t10:"IMG_4291.jpeg", t11:"IMG_4291.jpeg", t12:"IMG_4291.jpeg", t13:"IMG_4291.jpeg", t14:"IMG_4291.jpeg", t15:"IMG_4291.jpeg", t16:"IMG_4291.jpeg", t17:"IMG_4291.jpeg",
-  g1:"IMG_4292.jpeg", g2:"IMG_4292.jpeg", g3:"IMG_4292.jpeg", g4:"IMG_4292.jpeg", g5:"IMG_4292.jpeg", g6:"IMG_4292.jpeg", g7:"IMG_4292.jpeg", g8:"IMG_4292.jpeg", g9:"IMG_4292.jpeg", g10:"IMG_4292.jpeg", g11:"IMG_4292.jpeg", g12:"IMG_4292.jpeg", g13:"IMG_4292.jpeg", g14:"IMG_4292.jpeg", g15:"IMG_4292.jpeg", g16:"IMG_4292.jpeg", g17:"IMG_4292.jpeg", g18:"IMG_4292.jpeg",
-  r1:"IMG_4293.jpeg", r2:"IMG_4293.jpeg", r3:"IMG_4293.jpeg", r4:"IMG_4293.jpeg", r5:"IMG_4293.jpeg", r6:"IMG_4293.jpeg", r7:"IMG_4293.jpeg", r8:"IMG_4293.jpeg", r9:"IMG_4293.jpeg", r10:"IMG_4293.jpeg",
-  m1:"IMG_4295.jpeg", m2:"IMG_4295.jpeg", m3:"IMG_4295.jpeg", m4:"IMG_4295.jpeg", m5:"IMG_4295.jpeg", m6:"IMG_4295.jpeg", m7:"IMG_4295.jpeg", m8:"IMG_4295.jpeg", m9:"IMG_4295.jpeg",
-  m10:"IMG_4296.jpeg", m11:"IMG_4296.jpeg", m12:"IMG_4296.jpeg", m13:"IMG_4296.jpeg", m14:"IMG_4296.jpeg", m15:"IMG_4296.jpeg"
+  d5:"../IMG_4287.jpeg", d6:"../IMG_4287.jpeg", d7:"../IMG_4287.jpeg", d8:"../IMG_4287.jpeg", d9:"../IMG_4287.jpeg", d10:"../IMG_4287.jpeg", d11:"../IMG_4287.jpeg",
+  e1:"../IMG_4288.jpeg", e2:"../IMG_4288.jpeg", e3:"../IMG_4288.jpeg",
+  w5:"../IMG_4289.jpeg", w6:"../IMG_4289.jpeg", w7:"../IMG_4289.jpeg", w8:"../IMG_4289.jpeg", w9:"../IMG_4289.jpeg",
+  l1:"../IMG_4290.jpeg", l2:"../IMG_4290.jpeg", l3:"../IMG_4290.jpeg", l4:"../IMG_4290.jpeg", l5:"../IMG_4290.jpeg", l6:"../IMG_4290.jpeg", l7:"../IMG_4290.jpeg",
+  t1:"../IMG_4291.jpeg", t2:"../IMG_4291.jpeg", t3:"../IMG_4291.jpeg", t4:"../IMG_4291.jpeg", t5:"../IMG_4291.jpeg", t6:"../IMG_4291.jpeg", t7:"../IMG_4291.jpeg", t8:"../IMG_4291.jpeg", t9:"../IMG_4291.jpeg", t10:"../IMG_4291.jpeg", t11:"../IMG_4291.jpeg", t12:"../IMG_4291.jpeg", t13:"../IMG_4291.jpeg", t14:"../IMG_4291.jpeg", t15:"../IMG_4291.jpeg", t16:"../IMG_4291.jpeg", t17:"../IMG_4291.jpeg",
+  g1:"../IMG_4292.jpeg", g2:"../IMG_4292.jpeg", g3:"../IMG_4292.jpeg", g4:"../IMG_4292.jpeg", g5:"../IMG_4292.jpeg", g6:"../IMG_4292.jpeg", g7:"../IMG_4292.jpeg", g8:"../IMG_4292.jpeg", g9:"../IMG_4292.jpeg", g10:"../IMG_4292.jpeg", g11:"../IMG_4292.jpeg", g12:"../IMG_4292.jpeg", g13:"../IMG_4292.jpeg", g14:"../IMG_4292.jpeg", g15:"../IMG_4292.jpeg", g16:"../IMG_4292.jpeg", g17:"../IMG_4292.jpeg", g18:"../IMG_4292.jpeg",
+  r1:"../IMG_4293.jpeg", r2:"../IMG_4293.jpeg", r3:"../IMG_4293.jpeg", r4:"../IMG_4293.jpeg", r5:"../IMG_4293.jpeg", r6:"../IMG_4293.jpeg", r7:"../IMG_4293.jpeg", r8:"../IMG_4293.jpeg", r9:"../IMG_4293.jpeg", r10:"../IMG_4293.jpeg",
+  m1:"../IMG_4295.jpeg", m2:"../IMG_4295.jpeg", m3:"../IMG_4295.jpeg", m4:"../IMG_4295.jpeg", m5:"../IMG_4295.jpeg", m6:"../IMG_4295.jpeg", m7:"../IMG_4295.jpeg", m8:"../IMG_4295.jpeg", m9:"../IMG_4295.jpeg",
+  m10:"../IMG_4296.jpeg", m11:"../IMG_4296.jpeg", m12:"../IMG_4296.jpeg", m13:"../IMG_4296.jpeg", m14:"../IMG_4296.jpeg", m15:"../IMG_4296.jpeg"
 };
 window.KH_ITEMS.forEach(item => {
   if (KH_UPLOADED_IMAGE_MAP[item.id]) {
