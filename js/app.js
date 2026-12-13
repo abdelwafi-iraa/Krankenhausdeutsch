@@ -34,7 +34,7 @@
   let modalItem = null;
   function openModal(item) { modalItem = item; const old = $("modalVisual"); const fresh = visual(item, true); fresh.id = "modalVisual"; old.replaceWith(fresh); $("modalDe").textContent = item.de; $("modalAr").textContent = item.ar;
     const sourceBox = $("modalSource"); sourceBox.innerHTML = "";
-    const credit = (window.KH_IMAGE_CREDITS || []).find(c => item.img && item.img.includes(encodeURIComponent(c.file)));
+    const credit = item.cat === "respiratory" ? null : (window.KH_IMAGE_CREDITS || []).find(c => item.img && item.img.includes(encodeURIComponent(c.file)));
     if (credit) { const link = el("a", "", "مصدر الصورة والترخيص"); link.href = credit.source; link.target = "_blank"; link.rel = "noopener"; sourceBox.appendChild(link); sourceBox.appendChild(el("span", "", " · " + credit.license)); }
     $("modal").hidden = false; }
   $("closeModal").addEventListener("click", () => ($("modal").hidden = true));
