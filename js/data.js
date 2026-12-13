@@ -260,3 +260,22 @@ window.KH_IMAGE_CREDITS = [
 {file:"Image of hospital equipment.jpg",source:"https://commons.wikimedia.org/wiki/File:Image_of_hospital_equipment.jpg",license:"CC0"}
 ];
 window.KH_ITEMS.forEach(item => { const file = {"r1":"Hospital bed for patients.jpg","r5":"Nurse Call Button at Hospital (17238701230).jpg","r7":"Patient lying in bed in intensive care unit of hospital with apparatuses and hemodialysis machine.jpg","e1":"Defibrillator.jpg","v2":"Aneroid Sphygmomanometer.jpg","v6":"Blood pressure measurement using an aneroid sphygmomanometer.jpg","l1":"Home Care Hospital Bed Positions.png","l2":"Home Care Bed Back-lying Position.png","l3":"Home Care Bed Stomach-lying Position.png","t1":"Respiratory system complete ar.svg","t2":"Respiratory system complete ar.svg","t3":"Respiratory system complete ar.svg","t4":"Respiratory system complete ar.svg","t5":"Respiratory system complete ar.svg","t6":"Respiratory system complete ar.svg","t7":"Respiratory system complete ar.svg","t8":"Respiratory system complete ar.svg","t9":"Respiratory system complete ar.svg","t10":"Respiratory system complete ar.svg","t11":"Respiratory system complete ar.svg","t12":"Respiratory system complete ar.svg","t13":"Human Anatomy (NIH BioArt 519 - 657942).png","t14":"Human Anatomy (NIH BioArt 519 - 657942).png","t15":"Human Anatomy (NIH BioArt 519 - 657942).png","t16":"Human Anatomy (NIH BioArt 519 - 657942).png","t17":"Human Anatomy (NIH BioArt 519 - 657942).png","g1":"Digestive System Diagram.jpg","g2":"Digestive System Diagram.jpg","g3":"Digestive System Diagram.jpg","g4":"Digestive System Diagram.jpg","g5":"Digestive System Diagram.jpg","g6":"Digestive System Diagram.jpg","g7":"Digestive System Diagram.jpg","g8":"Digestive System Diagram.jpg","g9":"Digestive System Diagram.jpg","g10":"Digestive System Diagram.jpg","g11":"Digestive System Diagram.jpg","g12":"Digestive System Diagram.jpg","g13":"Digestive System Diagram.jpg","g14":"Digestive System Diagram.jpg","g15":"Digestive System Diagram.jpg","g16":"Digestive System Diagram.jpg","g17":"Digestive System Diagram.jpg","g18":"Digestive System Diagram.jpg","r10":"Image of hospital equipment.jpg","r11":"Image of hospital equipment.jpg","e2":"Image of hospital equipment.jpg","e3":"Image of hospital equipment.jpg","e4":"Image of hospital equipment.jpg","e5":"Image of hospital equipment.jpg","e6":"Image of hospital equipment.jpg"}[item.id]; if (file) item.img = 'https://commons.wikimedia.org/wiki/Special:FilePath/' + encodeURIComponent(file).replace(/%2F/g,'/'); });
+
+// الصور التي رفعها المستخدم: ربط صفحات الصور بالفئات والمفردات المطابقة.
+const KH_UPLOADED_IMAGE_MAP = {
+  d5:"IMG_4287.jpeg", d6:"IMG_4287.jpeg", d7:"IMG_4287.jpeg", d8:"IMG_4287.jpeg", d9:"IMG_4287.jpeg", d10:"IMG_4287.jpeg", d11:"IMG_4287.jpeg",
+  e1:"IMG_4288.jpeg", e2:"IMG_4288.jpeg", e3:"IMG_4288.jpeg",
+  w5:"IMG_4289.jpeg", w6:"IMG_4289.jpeg", w7:"IMG_4289.jpeg", w8:"IMG_4289.jpeg", w9:"IMG_4289.jpeg",
+  l1:"IMG_4290.jpeg", l2:"IMG_4290.jpeg", l3:"IMG_4290.jpeg", l4:"IMG_4290.jpeg", l5:"IMG_4290.jpeg", l6:"IMG_4290.jpeg", l7:"IMG_4290.jpeg",
+  t1:"IMG_4291.jpeg", t2:"IMG_4291.jpeg", t3:"IMG_4291.jpeg", t4:"IMG_4291.jpeg", t5:"IMG_4291.jpeg", t6:"IMG_4291.jpeg", t7:"IMG_4291.jpeg", t8:"IMG_4291.jpeg", t9:"IMG_4291.jpeg", t10:"IMG_4291.jpeg", t11:"IMG_4291.jpeg", t12:"IMG_4291.jpeg", t13:"IMG_4291.jpeg", t14:"IMG_4291.jpeg", t15:"IMG_4291.jpeg", t16:"IMG_4291.jpeg", t17:"IMG_4291.jpeg",
+  g1:"IMG_4292.jpeg", g2:"IMG_4292.jpeg", g3:"IMG_4292.jpeg", g4:"IMG_4292.jpeg", g5:"IMG_4292.jpeg", g6:"IMG_4292.jpeg", g7:"IMG_4292.jpeg", g8:"IMG_4292.jpeg", g9:"IMG_4292.jpeg", g10:"IMG_4292.jpeg", g11:"IMG_4292.jpeg", g12:"IMG_4292.jpeg", g13:"IMG_4292.jpeg", g14:"IMG_4292.jpeg", g15:"IMG_4292.jpeg", g16:"IMG_4292.jpeg", g17:"IMG_4292.jpeg", g18:"IMG_4292.jpeg",
+  r1:"IMG_4293.jpeg", r2:"IMG_4293.jpeg", r3:"IMG_4293.jpeg", r4:"IMG_4293.jpeg", r5:"IMG_4293.jpeg", r6:"IMG_4293.jpeg", r7:"IMG_4293.jpeg", r8:"IMG_4293.jpeg", r9:"IMG_4293.jpeg", r10:"IMG_4293.jpeg",
+  m1:"IMG_4295.jpeg", m2:"IMG_4295.jpeg", m3:"IMG_4295.jpeg", m4:"IMG_4295.jpeg", m5:"IMG_4295.jpeg", m6:"IMG_4295.jpeg", m7:"IMG_4295.jpeg", m8:"IMG_4295.jpeg", m9:"IMG_4295.jpeg",
+  m10:"IMG_4296.jpeg", m11:"IMG_4296.jpeg", m12:"IMG_4296.jpeg", m13:"IMG_4296.jpeg", m14:"IMG_4296.jpeg", m15:"IMG_4296.jpeg"
+};
+window.KH_ITEMS.forEach(item => {
+  if (KH_UPLOADED_IMAGE_MAP[item.id]) {
+    item.img = KH_UPLOADED_IMAGE_MAP[item.id];
+    item.localImage = true;
+  }
+});
