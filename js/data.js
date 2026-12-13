@@ -262,7 +262,37 @@ window.KH_IMAGE_CREDITS = [
 window.KH_ITEMS.forEach(item => { const file = {"r1":"Hospital bed for patients.jpg","r5":"Nurse Call Button at Hospital (17238701230).jpg","r7":"Patient lying in bed in intensive care unit of hospital with apparatuses and hemodialysis machine.jpg","e1":"Defibrillator.jpg","v2":"Aneroid Sphygmomanometer.jpg","v6":"Blood pressure measurement using an aneroid sphygmomanometer.jpg","l1":"Home Care Hospital Bed Positions.png","l2":"Home Care Bed Back-lying Position.png","l3":"Home Care Bed Stomach-lying Position.png","t1":"Respiratory system complete ar.svg","t2":"Respiratory system complete ar.svg","t3":"Respiratory system complete ar.svg","t4":"Respiratory system complete ar.svg","t5":"Respiratory system complete ar.svg","t6":"Respiratory system complete ar.svg","t7":"Respiratory system complete ar.svg","t8":"Respiratory system complete ar.svg","t9":"Respiratory system complete ar.svg","t10":"Respiratory system complete ar.svg","t11":"Respiratory system complete ar.svg","t12":"Respiratory system complete ar.svg","t13":"Human Anatomy (NIH BioArt 519 - 657942).png","t14":"Human Anatomy (NIH BioArt 519 - 657942).png","t15":"Human Anatomy (NIH BioArt 519 - 657942).png","t16":"Human Anatomy (NIH BioArt 519 - 657942).png","t17":"Human Anatomy (NIH BioArt 519 - 657942).png","g1":"Digestive System Diagram.jpg","g2":"Digestive System Diagram.jpg","g3":"Digestive System Diagram.jpg","g4":"Digestive System Diagram.jpg","g5":"Digestive System Diagram.jpg","g6":"Digestive System Diagram.jpg","g7":"Digestive System Diagram.jpg","g8":"Digestive System Diagram.jpg","g9":"Digestive System Diagram.jpg","g10":"Digestive System Diagram.jpg","g11":"Digestive System Diagram.jpg","g12":"Digestive System Diagram.jpg","g13":"Digestive System Diagram.jpg","g14":"Digestive System Diagram.jpg","g15":"Digestive System Diagram.jpg","g16":"Digestive System Diagram.jpg","g17":"Digestive System Diagram.jpg","g18":"Digestive System Diagram.jpg","r10":"Image of hospital equipment.jpg","r11":"Image of hospital equipment.jpg","e2":"Image of hospital equipment.jpg","e3":"Image of hospital equipment.jpg","e4":"Image of hospital equipment.jpg","e5":"Image of hospital equipment.jpg","e6":"Image of hospital equipment.jpg"}[item.id]; if (file) item.img = 'https://commons.wikimedia.org/wiki/Special:FilePath/' + encodeURIComponent(file).replace(/%2F/g,'/'); });
 
 // الصور المرفوعة: صور منفصلة لوضعيات المريض السبع.
-const KH_UPLOADED_IMAGE_MAP = {};
+const KH_UPLOADED_IMAGE_MAP = {
+  "d11": "https://raw.githubusercontent.com/abdelwafi-iraa/Krankenhausdeutsch/main/IMG_4341.jpg",
+  "e2": "https://raw.githubusercontent.com/abdelwafi-iraa/Krankenhausdeutsch/main/IMG_4340.jpg",
+  "e3": "https://raw.githubusercontent.com/abdelwafi-iraa/Krankenhausdeutsch/main/IMG_4339.jpg",
+  "s6": "https://raw.githubusercontent.com/abdelwafi-iraa/Krankenhausdeutsch/main/IMG_4343.jpg",
+  "b8": "https://raw.githubusercontent.com/abdelwafi-iraa/Krankenhausdeutsch/main/IMG_4344.jpg",
+  "w3": "https://raw.githubusercontent.com/abdelwafi-iraa/Krankenhausdeutsch/main/IMG_4346.jpg",
+  "m7": "https://raw.githubusercontent.com/abdelwafi-iraa/Krankenhausdeutsch/main/IMG_4347.jpg",
+  "m13": "https://raw.githubusercontent.com/abdelwafi-iraa/Krankenhausdeutsch/main/IMG_4348.jpg",
+  "m6": "https://raw.githubusercontent.com/abdelwafi-iraa/Krankenhausdeutsch/main/IMG_4349.jpg",
+  "m2": "https://raw.githubusercontent.com/abdelwafi-iraa/Krankenhausdeutsch/main/IMG_4350.jpg",
+  "m1": "https://raw.githubusercontent.com/abdelwafi-iraa/Krankenhausdeutsch/main/IMG_4351.jpg",
+  "r7": "https://raw.githubusercontent.com/abdelwafi-iraa/Krankenhausdeutsch/main/IMG_4352.jpg",
+  "l5": "https://raw.githubusercontent.com/abdelwafi-iraa/Krankenhausdeutsch/main/IMG_4353.jpg",
+  "l6": "https://raw.githubusercontent.com/abdelwafi-iraa/Krankenhausdeutsch/main/IMG_4354.jpg",
+  "r2": "https://raw.githubusercontent.com/abdelwafi-iraa/Krankenhausdeutsch/main/IMG_4356.jpg",
+  "l3": "https://raw.githubusercontent.com/abdelwafi-iraa/Krankenhausdeutsch/main/IMG_4357.jpg",
+  "l2": "https://raw.githubusercontent.com/abdelwafi-iraa/Krankenhausdeutsch/main/IMG_4358.jpg",
+  "l1": "https://raw.githubusercontent.com/abdelwafi-iraa/Krankenhausdeutsch/main/IMG_4359.jpg",
+  "w6": "https://raw.githubusercontent.com/abdelwafi-iraa/Krankenhausdeutsch/main/IMG_4360.jpg",
+  "w8": "https://raw.githubusercontent.com/abdelwafi-iraa/Krankenhausdeutsch/main/IMG_4361.jpg",
+  "w7": "https://raw.githubusercontent.com/abdelwafi-iraa/Krankenhausdeutsch/main/IMG_4362.jpg",
+  "w5": "https://raw.githubusercontent.com/abdelwafi-iraa/Krankenhausdeutsch/main/IMG_4364.jpg",
+  "e1": "https://raw.githubusercontent.com/abdelwafi-iraa/Krankenhausdeutsch/main/IMG_4365.jpg",
+  "d5": "https://raw.githubusercontent.com/abdelwafi-iraa/Krankenhausdeutsch/main/IMG_4366.jpg",
+  "d6": "https://raw.githubusercontent.com/abdelwafi-iraa/Krankenhausdeutsch/main/IMG_4367.jpg",
+  "d8": "https://raw.githubusercontent.com/abdelwafi-iraa/Krankenhausdeutsch/main/IMG_4368.jpg",
+  "d9": "https://raw.githubusercontent.com/abdelwafi-iraa/Krankenhausdeutsch/main/IMG_4369.jpg",
+  "d10": "https://raw.githubusercontent.com/abdelwafi-iraa/Krankenhausdeutsch/main/IMG_4370.jpg",
+  "e4": "https://raw.githubusercontent.com/abdelwafi-iraa/Krankenhausdeutsch/main/IMG_4371.jpg"
+};
 window.KH_ITEMS.forEach(item => {
   if (KH_UPLOADED_IMAGE_MAP[item.id]) {
     item.img = KH_UPLOADED_IMAGE_MAP[item.id];
