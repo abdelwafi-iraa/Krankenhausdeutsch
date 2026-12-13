@@ -263,6 +263,25 @@ window.KH_ITEMS.forEach(item => { const file = {"r1":"Hospital bed for patients.
 
 // الصور المرفوعة: صور منفصلة لوضعيات المريض السبع.
 const KH_UPLOADED_IMAGE_MAP = {
+  d6:"https://raw.githubusercontent.com/abdelwafi-iraa/Krankenhausdeutsch/main/IMG_4287.jpg",
+  d8:"https://raw.githubusercontent.com/abdelwafi-iraa/Krankenhausdeutsch/main/IMG_4287%202.jpg",
+  d9:"https://raw.githubusercontent.com/abdelwafi-iraa/Krankenhausdeutsch/main/IMG_4287%203.jpg",
+  d10:"https://raw.githubusercontent.com/abdelwafi-iraa/Krankenhausdeutsch/main/IMG_4287%204.jpg",
+  w6:"https://raw.githubusercontent.com/abdelwafi-iraa/Krankenhausdeutsch/main/IMG_4289%202.jpg",
+  w9:"https://raw.githubusercontent.com/abdelwafi-iraa/Krankenhausdeutsch/main/IMG_4289.jpg",
+  l7:"https://raw.githubusercontent.com/abdelwafi-iraa/Krankenhausdeutsch/main/IMG_4290.jpg",
+  r7:"https://raw.githubusercontent.com/abdelwafi-iraa/Krankenhausdeutsch/main/IMG_4293.jpg",
+  m2:"https://raw.githubusercontent.com/abdelwafi-iraa/Krankenhausdeutsch/main/IMG_4295%202.jpg",
+  m6:"https://raw.githubusercontent.com/abdelwafi-iraa/Krankenhausdeutsch/main/IMG_4295%203.jpg",
+  m4:"https://raw.githubusercontent.com/abdelwafi-iraa/Krankenhausdeutsch/main/IMG_4295%204.jpg",
+  m7:"https://raw.githubusercontent.com/abdelwafi-iraa/Krankenhausdeutsch/main/IMG_4295%205.jpg",
+  w3:"https://raw.githubusercontent.com/abdelwafi-iraa/Krankenhausdeutsch/main/IMG_4295%206.jpg",
+  m1:"https://raw.githubusercontent.com/abdelwafi-iraa/Krankenhausdeutsch/main/IMG_4295.jpg",
+  b8:"https://raw.githubusercontent.com/abdelwafi-iraa/Krankenhausdeutsch/main/IMG_4296%202.jpg",
+  s6:"https://raw.githubusercontent.com/abdelwafi-iraa/Krankenhausdeutsch/main/IMG_4296%203.jpg",
+  m10:"https://raw.githubusercontent.com/abdelwafi-iraa/Krankenhausdeutsch/main/IMG_4296.jpg",
+  e2:"https://raw.githubusercontent.com/abdelwafi-iraa/Krankenhausdeutsch/main/IMG_4316.jpg",
+  e3:"https://raw.githubusercontent.com/abdelwafi-iraa/Krankenhausdeutsch/main/IMG_4317.jpg"
 };
 window.KH_ITEMS.forEach(item => {
   if (KH_UPLOADED_IMAGE_MAP[item.id]) {
