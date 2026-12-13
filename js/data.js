@@ -263,6 +263,7 @@ window.KH_ITEMS.forEach(item => { const file = {"r1":"Hospital bed for patients.
 
 // الصور التي رفعها المستخدم: ربط صفحات الصور بالفئات والمفردات المطابقة.
 const KH_UPLOADED_IMAGE_MAP = {
+  d1:"../IMG_4294.jpeg", d2:"../IMG_4294.jpeg", d3:"../IMG_4294.jpeg", d4:"../IMG_4294.jpeg",
   d5:"../IMG_4287.jpeg", d6:"../IMG_4287.jpeg", d7:"../IMG_4287.jpeg", d8:"../IMG_4287.jpeg", d9:"../IMG_4287.jpeg", d10:"../IMG_4287.jpeg", d11:"../IMG_4287.jpeg",
   e1:"../IMG_4288.jpeg", e2:"../IMG_4288.jpeg", e3:"../IMG_4288.jpeg",
   w5:"../IMG_4289.jpeg", w6:"../IMG_4289.jpeg", w7:"../IMG_4289.jpeg", w8:"../IMG_4289.jpeg", w9:"../IMG_4289.jpeg",
