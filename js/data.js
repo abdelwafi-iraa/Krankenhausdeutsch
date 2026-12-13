@@ -239,7 +239,7 @@ window.KH_WORKSHEETS = [
 {cat:"position",title:"تسمية وضعيات المريض",de:"Bildbeschriftung",task:"اكتب أسماء وضعيات المريض على الصور.",duration:"5 دقائق",page:98,link:"https://learningapps.org/watch?v=khfix-20261213-b6b536e"},
 {cat:"documentation",title:"إعادة كتابة تقرير التمريض",de:"Pflegebericht",task:"أعد كتابة تقرير التمريض بجمل كاملة، واكتب الاختصارات كاملة.",duration:"25 دقيقة",page:99},
 {cat:"documentation",title:"وصف ورقة متابعة العلامات الحيوية",de:"Kurvenblatt",task:"صف القيم لزميلك دون أن يرى الورقة، ودعه يسجلها في نموذج فارغ. ثم بدّل الأدوار.",duration:"25 دقيقة",page:100},
-{cat:"respiratory",title:"تسمية أجزاء الجهاز التنفسي والقلب",de:"Bildbeschriftung",task:"اكتب أسماء الأجزاء المشار إليها بالأرقام على الرسم.",duration:"20 دقيقة",page:104,link:"https://learningapps.org/watch?v=khfix-20261213-b6b536e"},
+{cat:"respiratory",title:"تسمية أجزاء الجهاز التنفسي والقلب",de:"Bildbeschriftung",task:"اكتب أسماء الأجزاء المشار إليها بالأرقام على الرسم.",duration:"20 دقيقة",page:104},
 {cat:"respiratory",title:"تسمية الرسم بشكل ثنائي",de:"Bildbeschriftung – analog",task:"اعمل مع زميلك لتسمية أجزاء الجهاز التنفسي والقلب.",duration:"20 دقيقة",page:105},
 {cat:"digestive",title:"المصطلحات اللاتينية للجهاز الهضمي",de:"Terminologie",task:"طابق المصطلحات الألمانية لأجزاء الجهاز الهضمي مع مقابلاتها اللاتينية.",duration:"15 دقيقة",page:106,link:"https://learningapps.org/display?v=khfix-20261213-b6b536e"},
 {cat:"digestive",title:"مطابقة أجزاء الجهاز الهضمي بالصور",de:"Paarzuordnung",task:"صل أسماء الأعضاء بالصور المناسبة.",duration:"10 دقائق",page:106,link:"https://learningapps.org/display?v=khfix-20261213-b6b536e"},
@@ -250,7 +250,6 @@ window.KH_WORKSHEETS = [
 
 // Wikimedia Commons images. Image sources and licenses are documented in the app's credits section.
 window.KH_IMAGE_CREDITS = [
-{file:"Respiratory system complete ar.svg",source:"https://commons.wikimedia.org/wiki/File:Respiratory_system_complete_ar.svg",license:"Public domain"},
 {file:"Digestive System Diagram.jpg",source:"https://commons.wikimedia.org/wiki/File:Digestive_System_Diagram.jpg",license:"CC BY 4.0"},
 {file:"Home Care Hospital Bed Positions.png",source:"https://commons.wikimedia.org/wiki/File:Home_Care_Hospital_Bed_Positions.png",license:"CC BY-SA 4.0"},
 {file:"Hospital bed for patients.jpg",source:"https://commons.wikimedia.org/wiki/File:Hospital_bed_for_patients.jpg",license:"See Commons file page"},
