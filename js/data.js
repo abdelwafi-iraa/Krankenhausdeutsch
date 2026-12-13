@@ -283,7 +283,6 @@ const KH_UPLOADED_IMAGE_MAP = {
   "l5": "https://raw.githubusercontent.com/abdelwafi-iraa/Krankenhausdeutsch/main/IMG_4354.jpg",
   "l6": "https://raw.githubusercontent.com/abdelwafi-iraa/Krankenhausdeutsch/main/IMG_4355.jpg",
   "l7": "https://raw.githubusercontent.com/abdelwafi-iraa/Krankenhausdeutsch/main/IMG_4353.jpg",
-  "r2": "https://raw.githubusercontent.com/abdelwafi-iraa/Krankenhausdeutsch/main/IMG_4356.jpg",
   "w6": "https://raw.githubusercontent.com/abdelwafi-iraa/Krankenhausdeutsch/main/IMG_4360.jpg",
   "w8": "https://raw.githubusercontent.com/abdelwafi-iraa/Krankenhausdeutsch/main/IMG_4361.jpg",
   "w7": "https://raw.githubusercontent.com/abdelwafi-iraa/Krankenhausdeutsch/main/IMG_4362.jpg",
