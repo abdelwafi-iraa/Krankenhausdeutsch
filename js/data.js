@@ -297,12 +297,12 @@ const KH_UPLOADED_IMAGE_MAP = {
   "d9": "https://raw.githubusercontent.com/abdelwafi-iraa/Krankenhausdeutsch/main/IMG_4369.jpg?v=20261213-2",
   "d10": "https://raw.githubusercontent.com/abdelwafi-iraa/Krankenhausdeutsch/main/IMG_4370.jpg?v=20261213-2",
   "e4": "https://raw.githubusercontent.com/abdelwafi-iraa/Krankenhausdeutsch/main/IMG_4371.jpg?v=20261213-2",
-  "t1": "https://raw.githubusercontent.com/abdelwafi-iraa/Krankenhausdeutsch/main/IMG_4387.jpg?v=20261213-3",
-  "t2": "https://raw.githubusercontent.com/abdelwafi-iraa/Krankenhausdeutsch/main/IMG_4394.jpg?v=20261213-3",
-  "t3": "https://raw.githubusercontent.com/abdelwafi-iraa/Krankenhausdeutsch/main/IMG_4388.jpg?v=20261213-3",
-  "t4": "https://raw.githubusercontent.com/abdelwafi-iraa/Krankenhausdeutsch/main/IMG_4390.jpg?v=20261213-3",
-  "t5": "https://raw.githubusercontent.com/abdelwafi-iraa/Krankenhausdeutsch/main/IMG_4393.jpg?v=20261213-3",
-  "t6": "https://raw.githubusercontent.com/abdelwafi-iraa/Krankenhausdeutsch/main/IMG_4392.jpg?v=20261213-3"
+  "t1": "IMG_4387.jpg",
+  "t2": "IMG_4394.jpg",
+  "t3": "IMG_4388.jpg",
+  "t4": "IMG_4390.jpg",
+  "t5": "IMG_4393.jpg",
+  "t6": "IMG_4392.jpg"
 };
 window.KH_ITEMS.forEach(item => {
   if (KH_UPLOADED_IMAGE_MAP[item.id]) {
