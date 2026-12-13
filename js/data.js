@@ -310,3 +310,11 @@ window.KH_ITEMS.forEach(item => {
     item.localImage = true;
   }
 });
+
+// هذا القسم يعرض المصطلحات دون صور.
+window.KH_ITEMS.forEach(item => {
+  if (item.cat === "respiratory") {
+    delete item.img;
+    delete item.localImage;
+  }
+});
