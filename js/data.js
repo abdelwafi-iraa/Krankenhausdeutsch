@@ -259,7 +259,7 @@ window.KH_IMAGE_CREDITS = [
 {file:"Human Anatomy (NIH BioArt 519 - 657942).png",source:"https://commons.wikimedia.org/wiki/File:Human_Anatomy_(NIH_BioArt_519_-_657942).png",license:"Public domain / NIH"},
 {file:"Image of hospital equipment.jpg",source:"https://commons.wikimedia.org/wiki/File:Image_of_hospital_equipment.jpg",license:"CC0"}
 ];
-window.KH_ITEMS.forEach(item => { const file = {"r1":"Hospital bed for patients.jpg","r5":"Nurse Call Button at Hospital (17238701230).jpg","r7":"Patient lying in bed in intensive care unit of hospital with apparatuses and hemodialysis machine.jpg","e1":"Defibrillator.jpg","v2":"Aneroid Sphygmomanometer.jpg","v6":"Blood pressure measurement using an aneroid sphygmomanometer.jpg","l1":"Home Care Hospital Bed Positions.png","l2":"Home Care Bed Back-lying Position.png","l3":"Home Care Bed Stomach-lying Position.png","t7":"Respiratory system complete ar.svg","t8":"Respiratory system complete ar.svg","t9":"Respiratory system complete ar.svg","t10":"Respiratory system complete ar.svg","t11":"Respiratory system complete ar.svg","t12":"Respiratory system complete ar.svg","t13":"Human Anatomy (NIH BioArt 519 - 657942).png","t14":"Human Anatomy (NIH BioArt 519 - 657942).png","t15":"Human Anatomy (NIH BioArt 519 - 657942).png","t16":"Human Anatomy (NIH BioArt 519 - 657942).png","t17":"Human Anatomy (NIH BioArt 519 - 657942).png","g1":"Digestive System Diagram.jpg","g2":"Digestive System Diagram.jpg","g3":"Digestive System Diagram.jpg","g4":"Digestive System Diagram.jpg","g5":"Digestive System Diagram.jpg","g6":"Digestive System Diagram.jpg","g7":"Digestive System Diagram.jpg","g8":"Digestive System Diagram.jpg","g9":"Digestive System Diagram.jpg","g10":"Digestive System Diagram.jpg","g11":"Digestive System Diagram.jpg","g12":"Digestive System Diagram.jpg","g13":"Digestive System Diagram.jpg","g14":"Digestive System Diagram.jpg","g15":"Digestive System Diagram.jpg","g16":"Digestive System Diagram.jpg","g17":"Digestive System Diagram.jpg","g18":"Digestive System Diagram.jpg","r10":"Image of hospital equipment.jpg","r11":"Image of hospital equipment.jpg","e2":"Image of hospital equipment.jpg","e3":"Image of hospital equipment.jpg","e4":"Image of hospital equipment.jpg","e5":"Image of hospital equipment.jpg","e6":"Image of hospital equipment.jpg"}[item.id]; if (file) item.img = 'https://commons.wikimedia.org/wiki/Special:FilePath/' + encodeURIComponent(file).replace(/%2F/g,'/'); });
+window.KH_ITEMS.forEach(item => { const file = {"r1":"Hospital bed for patients.jpg","r5":"Nurse Call Button at Hospital (17238701230).jpg","r7":"Patient lying in bed in intensive care unit of hospital with apparatuses and hemodialysis machine.jpg","e1":"Defibrillator.jpg","v2":"Aneroid Sphygmomanometer.jpg","v6":"Blood pressure measurement using an aneroid sphygmomanometer.jpg","l1":"Home Care Hospital Bed Positions.png","l2":"Home Care Bed Back-lying Position.png","l3":"Home Care Bed Stomach-lying Position.png","g1":"Digestive System Diagram.jpg","g2":"Digestive System Diagram.jpg","g3":"Digestive System Diagram.jpg","g4":"Digestive System Diagram.jpg","g5":"Digestive System Diagram.jpg","g6":"Digestive System Diagram.jpg","g7":"Digestive System Diagram.jpg","g8":"Digestive System Diagram.jpg","g9":"Digestive System Diagram.jpg","g10":"Digestive System Diagram.jpg","g11":"Digestive System Diagram.jpg","g12":"Digestive System Diagram.jpg","g13":"Digestive System Diagram.jpg","g14":"Digestive System Diagram.jpg","g15":"Digestive System Diagram.jpg","g16":"Digestive System Diagram.jpg","g17":"Digestive System Diagram.jpg","g18":"Digestive System Diagram.jpg","r10":"Image of hospital equipment.jpg","r11":"Image of hospital equipment.jpg","e2":"Image of hospital equipment.jpg","e3":"Image of hospital equipment.jpg","e4":"Image of hospital equipment.jpg","e5":"Image of hospital equipment.jpg","e6":"Image of hospital equipment.jpg"}[item.id]; if (file) item.img = 'https://commons.wikimedia.org/wiki/Special:FilePath/' + encodeURIComponent(file).replace(/%2F/g,'/'); });
 
 // الصور المرفوعة: صور منفصلة لوضعيات المريض السبع.
 const KH_UPLOADED_IMAGE_MAP = {
@@ -297,13 +297,12 @@ const KH_UPLOADED_IMAGE_MAP = {
   "d9": "https://raw.githubusercontent.com/abdelwafi-iraa/Krankenhausdeutsch/main/IMG_4369.jpg?v=khfix-20261213-b6b536e",
   "d10": "https://raw.githubusercontent.com/abdelwafi-iraa/Krankenhausdeutsch/main/IMG_4370.jpg?v=khfix-20261213-b6b536e",
   "e4": "https://raw.githubusercontent.com/abdelwafi-iraa/Krankenhausdeutsch/main/IMG_4371.jpg?v=khfix-20261213-b6b536e",
-  "t1": "https://raw.githubusercontent.com/abdelwafi-iraa/Krankenhausdeutsch/main/IMG_4387.jpg?v=khfix-20261213-b6b536e",
-  "t2": "https://raw.githubusercontent.com/abdelwafi-iraa/Krankenhausdeutsch/main/IMG_4394.jpg?v=khfix-20261213-b6b536e",
-  "t3": "https://raw.githubusercontent.com/abdelwafi-iraa/Krankenhausdeutsch/main/IMG_4388.jpg?v=khfix-20261213-b6b536e",
-  "t4": "https://raw.githubusercontent.com/abdelwafi-iraa/Krankenhausdeutsch/main/IMG_4390.jpg?v=khfix-20261213-b6b536e",
-  "t5": "https://raw.githubusercontent.com/abdelwafi-iraa/Krankenhausdeutsch/main/IMG_4393.jpg?v=khfix-20261213-b6b536e",
-  "t6": "https://raw.githubusercontent.com/abdelwafi-iraa/Krankenhausdeutsch/main/IMG_4392.jpg?v=khfix-20261213-b6b536e"
-};
+  
+  
+  
+  
+  
+  };
 window.KH_ITEMS.forEach(item => {
   if (KH_UPLOADED_IMAGE_MAP[item.id]) {
     item.img = KH_UPLOADED_IMAGE_MAP[item.id];
